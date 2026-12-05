@@ -18,8 +18,6 @@ I am building practical skills for IT Support, Network Support, and entry-level 
 - Network testing and troubleshooting
 - Clear technical documentation
 
-> These are the topics represented by the current lab filenames and learning plan. Refer to each lab report for the exact configuration and verified results.
-
 ## Practical labs
 
 | Lab | File | Focus |
@@ -45,34 +43,6 @@ The files are Packet Tracer project files, not screenshots. A compatible version
 
 
 The existing Packet Tracer files are currently kept in the repository root so their original locations remain unchanged. They can be moved into the folders above as each lab is fully documented.
-
-## Next areas to add
-
-- IPv4 addressing, subnetting, and subnet calculations
-- VLAN creation, access ports, and trunk configuration
-- Inter-VLAN routing
-- Static routing and dynamic routing fundamentals
-- DHCP scopes and troubleshooting
-- DNS, NAT, and access control lists
-- Network troubleshooting using `ping`, `ipconfig`, and `tracert`
-- Windows administration and basic endpoint security
-- Cybersecurity fundamentals and safe defensive labs
-
-## Evidence and quality standards
-
-For every completed lab, I aim to include:
-- The problem or objective
-- A labelled topology screenshot
-- Device models and connections
-- IP addressing table
-- Important configuration commands or settings
-- Tests performed and their actual outputs
-- Issues encountered, troubleshooting steps, and resolution
-- A short explanation of what I learned
-
-I will only mark a test as successful after verifying it in Packet Tracer or on the relevant system. No passwords, private IP details from real workplaces, or other sensitive information should be committed.
-
-## Contact
 
 **GitHub:** [@faizalyussif](https://github.com/faizalyussif)
 
