@@ -1,6 +1,6 @@
 # Networking & Cybersecurity Practical Lab Portfolio
 
-A hands-on portfolio documenting my practical learning in **computer networking, network configuration, troubleshooting, and cybersecurity fundamentals**. Most current exercises use **Cisco Packet Tracer** to design and test simulated networks.
+This repository contains some of the networking practicals I have been working on using Cisco Packet Tracer. I created it to keep track of what I learn, practise different network configurations, and improve my understanding of how computer networks work.
 
 This repository is a work in progress. I add lab files as I practise, document what I configure, and record the results and lessons learned.
 
