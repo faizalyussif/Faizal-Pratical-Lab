@@ -39,10 +39,5 @@ See the [lab index](docs/lab-index.md) for the current inventory and the [lab re
 5. Inspect the topology, review device configurations, and test connectivity.
 6. Use the lab report template to document the actual configuration and results.
 
-The files are Packet Tracer project files, not screenshots. A compatible version of Packet Tracer may be required.
-
-
-The existing Packet Tracer files are currently kept in the repository root so their original locations remain unchanged. They can be moved into the folders above as each lab is fully documented.
-
 **GitHub:** [@faizalyussif](https://github.com/faizalyussif)
 
