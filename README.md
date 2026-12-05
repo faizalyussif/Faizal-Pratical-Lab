@@ -43,26 +43,6 @@ See the [lab index](docs/lab-index.md) for the current inventory and the [lab re
 
 The files are Packet Tracer project files, not screenshots. A compatible version of Packet Tracer may be required.
 
-## Recommended repository structure
-
-As the portfolio grows, I will keep the project files and supporting evidence organised like this:
-
-```text
-Faizal-Pratical-Lab/
-├── README.md
-├── labs/
-│   ├── 01-basic-connectivity/
-│   ├── 02-multiple-pc-network/
-│   ├── 03-switch-router-connectivity/
-│   ├── 04-dhcp-wireless-network/
-│   └── 05-small-office-vlans/
-├── screenshots/
-│   └── README.md
-└── docs/
-    ├── lab-index.md
-    ├── lab-report-template.md
-    └── portfolio-roadmap.md
-```
 
 The existing Packet Tracer files are currently kept in the repository root so their original locations remain unchanged. They can be moved into the folders above as each lab is fully documented.
 
